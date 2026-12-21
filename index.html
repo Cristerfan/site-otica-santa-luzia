@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Óptica Santa Luzia</title>
+<meta name="claude:search" content="Site de uma página de uma ótica de família em Itumbiara, Goiás: conserto de óculos, óculos de grau, lentes e solares. Tem vídeos curtos da família, fotos da loja, horário, endereço e botão de WhatsApp. Parece um site institucional de comércio local, com faixas verdes e brancas.">
+<meta name="description" content="Ótica de família em Itumbiara desde 1992. Conserto de óculos com o seu Divino, óculos de grau, lentes e solares. Rua Rui de Almeida, 35, Centro. WhatsApp (64) 99661-7326.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Optician","name":"Óptica Santa Luzia","foundingDate":"1992","telephone":"+55 64 99661-7326","address":{"@type":"PostalAddress","streetAddress":"Rua Rui de Almeida, 35","addressLocality":"Itumbiara","addressRegion":"GO","postalCode":"75503-350","addressCountry":"BR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:30","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"07:30","closes":"12:00"}],"sameAs":["https://www.instagram.com/oticasantaluziaiub/"]}
+</script>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1612);--ink:light-dark(#14201a,#eef5f0);--mut:light-dark(#4d5a52,#a9b8ae);
+--verde:#1E9E4A;--verde2:light-dark(#178a3f,#2BD47A);--fundo:light-dark(#f1f7f2,#16211b);--linha:light-dark(#dfe8e1,#25332b);--escuro:#10201a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.05;margin:0 0 .4em;font-weight:900;letter-spacing:-.01em}
+h1{font-size:clamp(36px,6vw,58px)}
+h2{font-size:clamp(30px,4.4vw,46px)}
+h3{font-size:21px;font-weight:800;line-height:1.2}
+p{margin:0 0 1em;max-width:62ch}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none;border:2px solid transparent}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--verde2);outline-offset:3px}
+.zap{background:var(--verde);color:#fff}
+.zap:hover{background:#178a3f}
+.sec{border-color:currentColor}
+.ico{width:22px;height:22px;flex:none}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+header .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:none}
+header img{height:44px;width:auto}
+nav{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--verde2)}
+header .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:860px){nav{display:none}header .btn{margin-left:auto}}
+
+/* abertura */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:min(88vh,760px);background:var(--escuro);color:#fff}
+.hero .txt{padding:clamp(36px,6vw,84px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero h1 span{color:#2BD47A}
+.hero p{color:#cfe3d6;font-size:19px}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+.hero .sec{color:#fff}
+.nota{display:flex;align-items:center;gap:12px;margin-top:28px;font-size:15px;color:#cfe3d6}
+.nota b{font-size:30px;color:#fff;font-weight:900}
+.estrelas{color:#F5C518;letter-spacing:2px;font-size:18px}
+.hero .foto{position:relative;background:#0b1510}
+.hero .foto img{width:100%;height:100%;object-fit:cover}
+.hero .selo{position:absolute;left:20px;bottom:20px;background:var(--verde);color:#fff;font-weight:900;border-radius:14px;padding:12px 18px;line-height:1.1}
+.hero .selo b{display:block;font-size:34px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .foto{height:300px;order:-1}}
+
+/* conserto */
+.conserto{background:var(--verde);color:#fff}
+.conserto .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(28px,5vw,72px);align-items:center}
+.conserto p{color:#eafff1}
+.lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:26px 0;padding:0;list-style:none}
+.lista li{background:rgba(255,255,255,.12);border-radius:14px;padding:14px 16px;font-weight:700}
+.lista li small{display:block;font-weight:400;color:#d7f5e1;font-size:14px;margin-top:2px}
+.conserto .zap{background:#fff;color:#14532d}
+.conserto .zap:hover{background:#eafff1}
+.cel{border-radius:22px;overflow:hidden;background:#000;box-shadow:0 18px 40px rgba(0,0,0,.25);aspect-ratio:9/16}
+.cel video{width:100%;height:100%;object-fit:cover}
+.legenda{font-size:14px;margin-top:10px;color:inherit;opacity:.85}
+@media(max-width:860px){.conserto .in{grid-template-columns:1fr}.conserto .vid{max-width:340px}}
+
+/* família */
+.fam .in{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.pessoas{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:24px}
+.pessoa{border-top:3px solid var(--verde);padding-top:12px}
+.pessoa b{display:block;font-size:19px}
+.pessoa span{color:var(--mut);font-size:15px}
+@media(max-width:860px){.fam .in{grid-template-columns:1fr}.fam .vid{max-width:340px;order:2}}
+
+/* medidas */
+.medida{background:var(--fundo)}
+.medida .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(28px,5vw,72px);align-items:center}
+.passos{display:grid;gap:14px;margin:22px 0 0;padding:0;list-style:none;counter-reset:p}
+.passos li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.passos li::before{counter-increment:p;content:counter(p);width:44px;height:44px;border-radius:50%;background:var(--verde);color:#fff;font-weight:900;display:grid;place-items:center;font-size:19px}
+.passos b{display:block}
+.passos span{color:var(--mut);font-size:16px}
+@media(max-width:860px){.medida .in{grid-template-columns:1fr}.medida .vid{max-width:340px}}
+
+/* loja */
+.galeria{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px;margin-top:26px}
+.galeria img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+.galeria img:first-child{grid-row:span 2}
+@media(max-width:700px){.galeria{grid-template-columns:1fr 1fr;grid-template-rows:260px 180px 180px}.galeria img:first-child{grid-column:span 2;grid-row:auto}}
+.pagar{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:30px}
+.pagar div{background:var(--fundo);border-radius:16px;padding:18px 20px}
+.pagar b{display:block;font-size:22px;font-weight:900;color:var(--verde2)}
+
+/* como chegar */
+.chegar{background:var(--escuro);color:#fff}
+.chegar .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.chegar img{border-radius:18px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.dados{display:grid;gap:18px;margin:22px 0 28px}
+.dados>div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start}
+.dados svg{color:#2BD47A;margin-top:3px}
+.dados b{display:block}
+.dados span{color:#cfe3d6}
+.chegar .acoes{display:flex;flex-wrap:wrap;gap:12px}
+.chegar .sec{color:#fff}
+@media(max-width:860px){.chegar .in{grid-template-columns:1fr}}
+
+footer{padding:26px max(5vw,16px);font-size:14px;color:var(--mut);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;border-top:1px solid var(--linha)}
+footer a{color:var(--verde2)}
+
+.flut{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.flut svg{width:32px;height:32px;color:#fff}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-rel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+</svg>
+
+<header>
+  <div class="in">
+    <a href="#inicio" aria-label="Óptica Santa Luzia, início"><img src="img/logo.png" alt="Óptica Santa Luzia" width="160" height="44"></a>
+    <nav aria-label="Seções">
+      <a href="#conserto">Conserto</a>
+      <a href="#familia">A família</a>
+      <a href="#medidas">Óculos de grau</a>
+      <a href="#loja">A loja</a>
+      <a href="#chegar">Como chegar</a>
+    </nav>
+    <a class="btn zap" href="https://wa.me/5564996617326?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20%C3%93ptica%20Santa%20Luzia." target="_blank" rel="noopener"><svg class="ico"><use href="#i-zap"/></svg>WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="txt">
+    <h1>A ótica da família que <span>conserta e cuida</span> do seu óculos.</h1>
+    <p>Desde 1992 em Itumbiara. Óculos de grau, lentes, solares e o conserto do seu Divino, que trabalha na bancada há 34 anos.</p>
+    <div class="acoes">
+      <a class="btn zap" href="https://wa.me/5564996617326?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg class="ico"><use href="#i-zap"/></svg>Pedir orçamento</a>
+      <a class="btn sec" href="#chegar"><svg class="ico"><use href="#i-pin"/></svg>Como chegar</a>
+    </div>
+    <div class="nota"><b>4,9</b><div><span class="estrelas" aria-hidden="true">★★★★★</span><br>110 avaliações no Google</div></div>
+  </div>
+  <div class="foto">
+    <img src="img/f28443b6.jpg" alt="Fachada da Óptica Santa Luzia na Rua Rui de Almeida, Centro de Itumbiara" width="1600" height="1200">
+    <div class="selo"><b>34 anos</b>de família</div>
+  </div>
+</section>
+
+<section class="band conserto" id="conserto">
+  <div class="in">
+    <div>
+      <h2>Óculos quebrou? Traz aqui que a gente conserta.</h2>
+      <p>Aqui quem conserta é o seu Divino, na bancada da própria loja. Comprou em outra ótica? Pode trazer também.</p>
+      <ul class="lista">
+        <li>Parafuso e ajuste<small>Óculos torto, folgado ou caindo do rosto</small></li>
+        <li>Plaqueta nova<small>A peça que apoia no nariz</small></li>
+        <li>Mola e haste<small>Haste solta, quebrada ou com mola ruim</small></li>
+        <li>Solda de armação<small>Armação de metal partida</small></li>
+      </ul>
+      <a class="btn zap" href="https://wa.me/5564996617326?text=Ol%C3%A1!%20Meu%20%C3%B3culos%20precisa%20de%20conserto.%20Posso%20mandar%20uma%20foto%3F" target="_blank" rel="noopener"><svg class="ico"><use href="#i-zap"/></svg>Mandar foto do óculos</a>
+      <p class="legenda">Mande uma foto pelo WhatsApp e a gente diz se tem conserto e quanto fica.</p>
+    </div>
+    <div class="vid">
+      <div class="cel"><video src="video/v2.mp4" poster="img/capa-v2.jpg" controls playsinline preload="none" aria-label="Vídeo: 34 anos de balcão, com o seu Divino"></video></div>
+      <p class="legenda">34 anos de balcão: o seu Divino conta a história da loja.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band fam" id="familia">
+  <div class="in">
+    <div class="vid">
+      <div class="cel"><video src="video/v1.mp4" poster="img/capa-v1.jpg" controls playsinline preload="none" aria-label="Vídeo: por que escolher a Santa Luzia"></video></div>
+    </div>
+    <div>
+      <h2>Quem te atende é a família.</h2>
+      <p>O seu Divino abriu a primeira Santa Luzia em 1992. O endereço mudou e a moda dos óculos também, mas o jeito de atender é o mesmo: olho no olho, e ninguém sai daqui com o óculos ruim.</p>
+      <p>Deu problema no óculos depois? É só voltar aqui que a gente resolve.</p>
+      <div class="pessoas">
+        <div class="pessoa"><b>Divino</b><span>Fundador, o “Rei do Conserto”</span></div>
+        <div class="pessoa"><b>Crislaine</b><span>Atendimento e estilo</span></div>
+        <div class="pessoa"><b>Crislan</b><span>Montagem dos óculos</span></div>
+        <div class="pessoa"><b>Cristerfan</b><span>Filho, cuida do direcionamento da loja</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band medida" id="medidas">
+  <div class="in">
+    <div>
+      <h2>Óculos novo dando dor de cabeça?</h2>
+      <p>Muitas vezes o problema não é a lente, é a medida. Montar óculos de grau não é só encaixar a lente na armação: o centro da lente precisa ficar alinhado com o centro da sua pupila.</p>
+      <ol class="passos">
+        <li><div><b>Distância da pupila (DNP)</b><span>Medimos do centro do nariz até o centro de cada pupila, olho por olho.</span></div></li>
+        <li><div><b>Altura de montagem</b><span>Medimos do centro da pupila até a base do aro, com a armação que você escolheu, no seu rosto.</span></div></li>
+        <li><div><b>Montagem com calma</b><span>A lente é montada nessas medidas. Se a lente sai do centro, pode dar desvio de imagem e desconforto.</span></div></li>
+      </ol>
+    </div>
+    <div class="vid">
+      <div class="cel"><video src="video/v3b.mp4" poster="img/capa-v3b.jpg" controls playsinline preload="none" aria-label="Vídeo: o seu Divino explica as medidas do óculos"></video></div>
+      <p class="legenda">O seu Divino explica as medidas em 30 segundos.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="loja">
+  <div class="in">
+    <h2>Óculos de grau, lentes e solares.</h2>
+    <p>Venha provar com calma. Ajudamos a escolher a armação que combina com o seu rosto e com o seu bolso, com qualidade e preço justo.</p>
+    <div class="galeria">
+      <img src="img/7e8701fd.jpg" alt="Mesas de atendimento e vitrine de armações da loja" loading="lazy" width="1200" height="1600">
+      <img src="img/8354eace.jpg" alt="Vitrine de óculos de sol iluminada" loading="lazy" width="1200" height="1600">
+      <img src="img/e01ef65d.jpg" alt="Mesa de atendimento com espelho" loading="lazy" width="1200" height="1600">
+      <img src="img/bba2ae69.jpg" alt="Balcão e vitrines ao longo da loja" loading="lazy" width="1200" height="1600">
+      <img src="img/e1213d51.jpg" alt="Salão da loja com mesas de prova" loading="lazy" width="1200" height="1600">
+    </div>
+    <div class="pagar">
+      <div><b>Até 10x no cartão</b>Parcele o seu óculos no cartão de crédito.</div>
+      <div><b>Até 5x no crediário</b>Crediário próprio da loja. Pergunte como funciona.</div>
+    </div>
+  </div>
+</section>
+
+<section class="band chegar" id="chegar">
+  <div class="in">
+    <div>
+      <h2>Venha conversar com a gente.</h2>
+      <div class="dados">
+        <div><svg class="ico"><use href="#i-pin"/></svg><div><b>Rua Rui de Almeida, 35, Centro</b><span>Itumbiara, GO · CEP 75503-350</span></div></div>
+        <div><svg class="ico"><use href="#i-rel"/></svg><div><b>Segunda a sexta, das 7h30 às 18h</b><span>Sábado, das 7h30 às 12h · Domingo fechado</span></div></div>
+        <div><svg class="ico"><use href="#i-zap"/></svg><div><b>WhatsApp (64) 99661-7326</b><span>Orçamento, conserto e dúvidas</span></div></div>
+        <div><svg class="ico"><use href="#i-ig"/></svg><div><b>@oticasantaluziaiub</b><span>Vídeos e novidades no Instagram</span></div></div>
+      </div>
+      <div class="acoes">
+        <a class="btn zap" href="https://wa.me/5564996617326?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20%C3%93ptica%20Santa%20Luzia." target="_blank" rel="noopener"><svg class="ico"><use href="#i-zap"/></svg>Chamar no WhatsApp</a>
+        <a class="btn sec" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%93ptica%20Santa%20Luzia%20Rua%20Rui%20de%20Almeida%2035%20Itumbiara" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg>Abrir no mapa</a>
+        <a class="btn sec" href="https://www.instagram.com/oticasantaluziaiub/" target="_blank" rel="noopener"><svg class="ico"><use href="#i-ig"/></svg>Instagram</a>
+      </div>
+    </div>
+    <img src="img/afd2a9bb.jpg" alt="Prédio da Óptica Santa Luzia visto da rua" loading="lazy" width="1600" height="1200">
+  </div>
+</section>
+</main>
+
+<footer>
+  <span>Óptica Santa Luzia · ótica de família desde 1992 · Itumbiara, GO</span>
+  <span>Rua Rui de Almeida, 35, Centro · <a href="https://wa.me/5564996617326" target="_blank" rel="noopener">(64) 99661-7326</a></span>
+</footer>
+
+<a class="flut" href="https://wa.me/5564996617326?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20%C3%93ptica%20Santa%20Luzia." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg><use href="#i-zap"/></svg></a>
+
+</body>
+</html>
